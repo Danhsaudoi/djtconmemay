@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VioletWear | Form liên hệ</title>
+    <meta name="description" content="Biểu mẫu liên hệ: tên, số điện thoại, yêu cầu/câu hỏi." />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="container topbar-inner">
+        <a class="brand" href="index.html">
+          <img class="brand-logo" src="images/logo.svg" alt="Logo VioletWear" />
+          <div>
+            <div class="brand-name">VioletWear</div>
+            <span class="brand-tagline">Quần áo đẹp – giá hợp lý</span>
+          </div>
+        </a>
+        <nav class="nav" aria-label="Điều hướng chính">
+          <a href="index.html">Trang chủ</a>
+          <a href="products.html">Sản phẩm</a>
+          <a class="active" href="contact.html">Liên hệ</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-grid">
+          <div class="hero-card">
+            <h1>Form liên hệ / đặt câu hỏi</h1>
+            <p>
+              Điền thông tin để shop liên hệ lại và hỗ trợ nhanh nhất.
+            </p>
+            <div class="cta-row">
+              <a class="btn" href="contact.html">← Quay lại liên hệ</a>
+              <a class="btn" href="products.html">Xem sản phẩm</a>
+            </div>
+            <p class="breadcrumbs">
+              Bạn đang ở: <a href="index.html">Trang chủ</a> / <a href="contact.html">Liên hệ</a> / <strong>Form</strong>
+            </p>
+          </div>
+          <aside class="stats">
+            <div class="stat">
+              <strong>Thông tin cần có</strong>
+              <span>Tên · SĐT · Yêu cầu/Câu hỏi</span>
+            </div>
+            <div class="stat">
+              <strong>Thời gian phản hồi</strong>
+              <span>Trong giờ làm việc (8:00–21:00)</span>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container contact-split">
+          <div class="panel">
+            <h2>Biểu mẫu</h2>
+            <p class="muted">Vui lòng điền đầy đủ thông tin bên dưới.</p>
+
+            <form action="mailto:lienhe@violetwear.example" method="post" enctype="text/plain">
+              <label>
+                Tên
+                <input name="Tên" type="text" placeholder="Ví dụ: Nguyễn Văn A" required />
+              </label>
+
+              <label>
+                Số điện thoại
+                <input
+                  name="Số điện thoại"
+                  type="tel"
+                  inputmode="tel"
+                  placeholder="Ví dụ: 0900 000 000"
+                  required
+                />
+              </label>
+
+              <label>
+                Yêu cầu / Câu hỏi
+                <textarea name="Yêu cầu/Câu hỏi" placeholder="Ví dụ: Mình muốn tư vấn size áo thun..." required></textarea>
+              </label>
+
+              <div class="form-actions">
+                <button class="btn primary" type="submit">Gửi</button>
+                <a class="btn" href="contact.html">Hủy</a>
+              </div>
+
+              <div class="hint">
+                Sau khi bấm <strong>Gửi</strong>, hệ thống sẽ tạo email với nội dung bạn vừa nhập.
+              </div>
+            </form>
+          </div>
+
+          <div class="panel">
+            <h2>Hướng dẫn nhanh</h2>
+            <div class="grid" style="grid-template-columns:1fr;gap:.8rem">
+              <article class="card">
+                <h3>Tư vấn size</h3>
+                <p>Ghi chiều cao/cân nặng và form bạn muốn (ôm/vừa/rộng).</p>
+              </article>
+              <article class="card">
+                <h3>Đặt hàng</h3>
+                <p>Ghi mã sản phẩm (ví dụ: TS-02) + màu + size.</p>
+              </article>
+              <article class="card">
+                <h3>Đổi trả</h3>
+                <p>Ghi lý do và tình trạng sản phẩm để được hỗ trợ nhanh.</p>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container footer-inner">
+        <div>
+          <div class="brand-name">VioletWear</div>
+          <p>Form liên hệ — gửi yêu cầu/câu hỏi nhanh.</p>
+          <p><strong>Hotline:</strong> 0900 000 000</p>
+          <p><strong>Email:</strong> lienhe@violetwear.example</p>
+        </div>
+        <div class="footer-links" aria-label="Liên kết nhanh">
+          <a href="index.html">Trang chủ</a>
+          <a href="products.html">Sản phẩm</a>
+          <a href="contact.html">Liên hệ</a>
+          <a href="form.html">Form liên hệ</a>
+        </div>
+      </div>
+      <div class="container copyright">
+        © <span>2026</span> VioletWear. All rights reserved.
+      </div>
+    </footer>
+  </body>
+</html>
